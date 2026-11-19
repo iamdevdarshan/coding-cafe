@@ -1,0 +1,1049 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Prabanjani> powershell
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Prabanjani> pwd
+
+Path
+----
+C:\Users\Prabanjani
+
+
+PS C:\Users\Prabanjani> ls
+
+
+    Directory: C:\Users\Prabanjani
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-08-2025     07:27                .anaconda
+d-----        26-06-2026     08:52                .android
+d-----        26-06-2026     07:20                .cache
+d-----        25-08-2026     15:38                .claude
+d-----        03-07-2026     11:29                .codex
+d-----        22-08-2025     13:52                .conda
+d-----        19-08-2025     07:27                .continuum
+d-----        14-08-2026     09:58                .copilot
+d-----        26-06-2026     07:23                .cursor
+d-----        28-06-2026     22:12                .expo
+d-----        19-08-2025     07:30                .ipynb_checkpoints
+d-----        19-08-2025     07:30                .ipython
+d-----        04-09-2025     23:07                .jupyter
+d-----        19-08-2025     07:36                .matplotlib
+d-----        15-07-2025     13:03                .ms-ad
+d-----        26-06-2026     16:31                .sbx-denybin
+d-----        24-01-2026     19:13                .thumbnails
+d-----        19-08-2025     07:36                .virtual_documents
+d-----        11-02-2025     11:38                .vscode
+d-----        14-08-2026     09:57                .vscode-shared
+d-----        19-08-2025     07:28                anaconda3
+d-----        28-02-2025     19:26                ansel
+d-----        20-06-2025     23:11                BrawlhallaReplays
+d-----        21-08-2025     14:27                CodingLessons
+d-r---        05-02-2025     05:02                Contacts
+d-r---        20-08-2026     16:55                Desktop
+d-r---        16-08-2026     21:40                Documents
+d-r---        30-08-2026     06:51                Downloads
+d-----        18-02-2026     23:42                Enscape
+d-r---        05-02-2025     05:02                Favorites
+d-----        07-09-2025     02:10                gsk_statement
+d-r---        05-02-2025     05:02                Links
+d-r---        05-02-2026     20:20                Music
+d-----        01-12-2025     18:30                node_modules
+dar--l        27-08-2026     17:13                OneDrive
+d-r---        03-02-2026     13:45                Pictures
+d-----        26-06-2026     07:25                Projects
+d-r---        05-02-2025     05:02                Saved Games
+d-r---        05-02-2025     06:24                Searches
+d-r---        08-02-2025     08:24                Videos
+d-----        30-11-2025     23:18                xprex-app
+-a----        25-08-2026     15:38          41745 .claude.json
+-a----        06-07-2026     16:07          31414 .claude.json.backup
+-a----        19-08-2025     07:28            146 .condarc
+-a----        07-11-2025     15:10             35 .python_history
+-a----        02-12-2025     21:38          41494 package-lock.json
+-a----        01-12-2025     18:30             54 package.json
+-a----        19-08-2025     07:38            617 Untitled.ipynb
+-a----        01-12-2025     18:32              0 {
+
+
+PS C:\Users\Prabanjani> ls -Force
+
+
+    Directory: C:\Users\Prabanjani
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-08-2025     07:27                .anaconda
+d-----        26-06-2026     08:52                .android
+d-----        26-06-2026     07:20                .cache
+d-----        25-08-2026     15:38                .claude
+d-----        03-07-2026     11:29                .codex
+d-----        22-08-2025     13:52                .conda
+d-----        19-08-2025     07:27                .continuum
+d-----        14-08-2026     09:58                .copilot
+d-----        26-06-2026     07:23                .cursor
+d-----        28-06-2026     22:12                .expo
+d-----        19-08-2025     07:30                .ipynb_checkpoints
+d-----        19-08-2025     07:30                .ipython
+d-----        04-09-2025     23:07                .jupyter
+d-----        19-08-2025     07:36                .matplotlib
+d-----        15-07-2025     13:03                .ms-ad
+d-----        26-06-2026     16:31                .sbx-denybin
+d-----        24-01-2026     19:13                .thumbnails
+d-----        19-08-2025     07:36                .virtual_documents
+d-----        11-02-2025     11:38                .vscode
+d-----        14-08-2026     09:57                .vscode-shared
+d-----        19-08-2025     07:28                anaconda3
+d-----        28-02-2025     19:26                ansel
+d--h--        05-02-2025     05:02                AppData
+d--hsl        05-02-2025     05:02                Application Data
+d-----        20-06-2025     23:11                BrawlhallaReplays
+d-----        21-08-2025     14:27                CodingLessons
+d-r---        05-02-2025     05:02                Contacts
+d--hsl        05-02-2025     05:02                Cookies
+d-r---        20-08-2026     16:55                Desktop
+d-r---        16-08-2026     21:40                Documents
+d-r---        30-08-2026     06:51                Downloads
+d-----        18-02-2026     23:42                Enscape
+d-r---        05-02-2025     05:02                Favorites
+d-----        07-09-2025     02:10                gsk_statement
+d-r---        05-02-2025     05:02                Links
+d--hsl        05-02-2025     05:02                Local Settings
+d-r---        05-02-2026     20:20                Music
+d--hsl        05-02-2025     05:02                My Documents
+d--hsl        05-02-2025     05:02                NetHood
+d-----        01-12-2025     18:30                node_modules
+dar--l        27-08-2026     17:13                OneDrive
+d-r---        03-02-2026     13:45                Pictures
+d--hsl        05-02-2025     05:02                PrintHood
+d-----        26-06-2026     07:25                Projects
+d--hsl        05-02-2025     05:02                Recent
+d-r---        05-02-2025     05:02                Saved Games
+d-r---        05-02-2025     06:24                Searches
+d--hsl        05-02-2025     05:02                SendTo
+d--hsl        05-02-2025     05:02                Start Menu
+d--hsl        05-02-2025     05:02                Templates
+d-r---        08-02-2025     08:24                Videos
+d-----        30-11-2025     23:18                xprex-app
+-a----        25-08-2026     15:38          41745 .claude.json
+-a----        06-07-2026     16:07          31414 .claude.json.backup
+-a----        19-08-2025     07:28            146 .condarc
+-a----        07-11-2025     15:10             35 .python_history
+-a-h--        27-08-2026     14:06       20709376 NTUSER.DAT
+-a-hs-        05-02-2025     05:02        4128768 ntuser.dat.LOG1
+-a-hs-        05-02-2025     05:02        4468736 ntuser.dat.LOG2
+-a-hs-        27-08-2026     17:07        1048576 NTUSER.DAT{ca5b323f-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  xR.0.regtrans-ms
+-a-hs-        27-08-2026     17:06        1048576 NTUSER.DAT{ca5b323f-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  xR.1.regtrans-ms
+-a-hs-        27-08-2026     17:06        1048576 NTUSER.DAT{ca5b323f-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  xR.2.regtrans-ms
+-a-hs-        27-08-2026     17:07          65536 NTUSER.DAT{ca5b323f-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  xR.blf
+-a-hs-        05-02-2025     05:02          65536 NTUSER.DAT{ca5b3240-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  M.blf
+-a-hs-        05-02-2025     05:02         524288 NTUSER.DAT{ca5b3240-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  MContainer000000000000000
+                                                  00001.regtrans-ms
+-a-hs-        05-02-2025     05:02         524288 NTUSER.DAT{ca5b3240-b9d5-
+                                                  11ef-b65f-282e89d5d642}.T
+                                                  MContainer000000000000000
+                                                  00002.regtrans-ms
+---hs-        05-02-2025     05:02             20 ntuser.ini
+-a----        02-12-2025     21:38          41494 package-lock.json
+-a----        01-12-2025     18:30             54 package.json
+-a----        19-08-2025     07:38            617 Untitled.ipynb
+-a----        01-12-2025     18:32              0 {
+
+
+PS C:\Users\Prabanjani> mkdir coding-cafe
+
+
+    Directory: C:\Users\Prabanjani
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:03                coding-cafe
+
+
+PS C:\Users\Prabanjani> cd coding-cafe
+PS C:\Users\Prabanjani\coding-cafe> md week01
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:03                week01
+
+
+PS C:\Users\Prabanjani\coding-cafe> md week02
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:03                week02
+
+
+PS C:\Users\Prabanjani\coding-cafe> ni README.md
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        30-08-2026     07:04              0 README.md
+
+
+PS C:\Users\Prabanjani\coding-cafe> li
+li : The term 'li' is not recognized as the name of a cmdlet, function,
+script file, or operable program. Check the spelling of the name, or if a
+path was included, verify that the path is correct and try again.
+At line:1 char:1
++ li
++ ~~
+    + CategoryInfo          : ObjectNotFound: (li:String) [], CommandNotFo
+   undException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe> ls
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:03                week01
+d-----        30-08-2026     07:03                week02
+-a----        30-08-2026     07:04              0 README.md
+
+
+PS C:\Users\Prabanjani\coding-cafe> cd week02
+PS C:\Users\Prabanjani\coding-cafe\week02> ni notes.md
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe\week02
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        30-08-2026     07:04              0 notes.md
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> cd..
+PS C:\Users\Prabanjani\coding-cafe> cd -
+cd : Cannot find path 'C:\Users\Prabanjani\coding-cafe\-' because it does
+not exist.
+At line:1 char:1
++ cd -
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Prabanjani\coding-
+   cafe\-:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.S
+   etLocationCommand
+
+PS C:\Users\Prabanjani\coding-cafe> cd ~
+PS C:\Users\Prabanjani> cd~
+cd~ : The term 'cd~' is not recognized as the name of a cmdlet, function,
+script file, or operable program. Check the spelling of the name, or if a
+path was included, verify that the path is correct and try again.
+At line:1 char:1
++ cd~
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (cd~:String) [], CommandNotF
+   oundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani> cd ~
+PS C:\Users\Prabanjani> ls
+
+
+    Directory: C:\Users\Prabanjani
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-08-2025     07:27                .anaconda
+d-----        26-06-2026     08:52                .android
+d-----        26-06-2026     07:20                .cache
+d-----        25-08-2026     15:38                .claude
+d-----        03-07-2026     11:29                .codex
+d-----        22-08-2025     13:52                .conda
+d-----        19-08-2025     07:27                .continuum
+d-----        14-08-2026     09:58                .copilot
+d-----        26-06-2026     07:23                .cursor
+d-----        28-06-2026     22:12                .expo
+d-----        19-08-2025     07:30                .ipynb_checkpoints
+d-----        19-08-2025     07:30                .ipython
+d-----        04-09-2025     23:07                .jupyter
+d-----        19-08-2025     07:36                .matplotlib
+d-----        15-07-2025     13:03                .ms-ad
+d-----        26-06-2026     16:31                .sbx-denybin
+d-----        24-01-2026     19:13                .thumbnails
+d-----        19-08-2025     07:36                .virtual_documents
+d-----        11-02-2025     11:38                .vscode
+d-----        14-08-2026     09:57                .vscode-shared
+d-----        19-08-2025     07:28                anaconda3
+d-----        28-02-2025     19:26                ansel
+d-----        20-06-2025     23:11                BrawlhallaReplays
+d-----        30-08-2026     07:04                coding-cafe
+d-----        21-08-2025     14:27                CodingLessons
+d-r---        05-02-2025     05:02                Contacts
+d-r---        20-08-2026     16:55                Desktop
+d-r---        16-08-2026     21:40                Documents
+d-r---        30-08-2026     06:51                Downloads
+d-----        18-02-2026     23:42                Enscape
+d-r---        05-02-2025     05:02                Favorites
+d-----        07-09-2025     02:10                gsk_statement
+d-r---        05-02-2025     05:02                Links
+d-r---        05-02-2026     20:20                Music
+d-----        01-12-2025     18:30                node_modules
+dar--l        30-08-2026     07:00                OneDrive
+d-r---        03-02-2026     13:45                Pictures
+d-----        26-06-2026     07:25                Projects
+d-r---        05-02-2025     05:02                Saved Games
+d-r---        05-02-2025     06:24                Searches
+d-r---        08-02-2025     08:24                Videos
+d-----        30-11-2025     23:18                xprex-app
+-a----        25-08-2026     15:38          41745 .claude.json
+-a----        06-07-2026     16:07          31414 .claude.json.backup
+-a----        19-08-2025     07:28            146 .condarc
+-a----        07-11-2025     15:10             35 .python_history
+-a----        02-12-2025     21:38          41494 package-lock.json
+-a----        01-12-2025     18:30             54 package.json
+-a----        19-08-2025     07:38            617 Untitled.ipynb
+-a----        01-12-2025     18:32              0 {
+
+
+PS C:\Users\Prabanjani> cd coding-cafe
+PS C:\Users\Prabanjani\coding-cafe> cd week02
+PS C:\Users\Prabanjani\coding-cafe\week02> "1. check" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> "\n 1.pwd showed the path to the folder that is currently being used \n" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> "ls- showed visbile files while ls- force showed hiddden ones as well" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> "Mode shows what type of file it is" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> cd~
+cd~ : The term 'cd~' is not recognized as the name of a cmdlet, function,
+script file, or operable program. Check the spelling of the name, or if a
+path was included, verify that the path is correct and try again.
+At line:1 char:1
++ cd~
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (cd~:String) [], CommandNotF
+   oundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe\week02> cd ~
+PS C:\Users\Prabanjani> cp README.md README-backup.md
+cp : Cannot find path 'C:\Users\Prabanjani\README.md' because it does not
+exist.
+At line:1 char:1
++ cp README.md README-backup.md
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Prabanjani\README.
+   md:String) [Copy-Item], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.C
+   opyItemCommand
+
+PS C:\Users\Prabanjani> cd coding-cafe
+PS C:\Users\Prabanjani\coding-cafe> cp README.md README-backup.md
+PS C:\Users\Prabanjani\coding-cafe> mv README-backup.md week01\
+PS C:\Users\Prabanjani\coding-cafe> cd week01
+PS C:\Users\Prabanjani\coding-cafe\week01> mv README-backup.md old-readme.md
+
+PS C:\Users\Prabanjani\coding-cafe\week01> ls
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe\week01
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        30-08-2026     07:04              0 old-readme.md
+
+
+PS C:\Users\Prabanjani\coding-cafe\week01> cd
+PS C:\Users\Prabanjani\coding-cafe\week01> cd
+PS C:\Users\Prabanjani\coding-cafe\week01> cd..
+PS C:\Users\Prabanjani\coding-cafe> cd week02
+PS C:\Users\Prabanjani\coding-cafe\week02> "5. 'mv' is used for bothing renaming and moving the file" >>notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> rm old-readme.md
+rm : Cannot find path
+'C:\Users\Prabanjani\coding-cafe\week02\old-readme.md' because it does not
+exist.
+At line:1 char:1
++ rm old-readme.md
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Praban...2\old-rea
+   dme.md:String) [Remove-Item], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.R
+   emoveItemCommand
+
+PS C:\Users\Prabanjani\coding-cafe\week02> cd..
+PS C:\Users\Prabanjani\coding-cafe> cd week01
+PS C:\Users\Prabanjani\coding-cafe\week01> rm old-readme.md
+PS C:\Users\Prabanjani\coding-cafe\week01> ls
+PS C:\Users\Prabanjani\coding-cafe\week01> ls
+PS C:\Users\Prabanjani\coding-cafe\week01> $env:Path
+C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\Program Files\HP\OMEN-Broadcast\Common;C:\Program Files\nodejs\;C:\Program Files\Common Files\Autodesk Shared\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\Prabanjani\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Prabanjani\AppData\Local\Programs\Python\Python313\;C:\Users\Prabanjani\AppData\Local\Programs\Python\Launcher\;C:\Users\Prabanjani\AppData\Local\Microsoft\WindowsApps;C:\Users\Prabanjani\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramFiles\JetBrains\PyCharm 2025.1.2\bin;;C:\Users\Prabanjani\AppData\Roaming\npm;C:\Users\Prabanjani\AppData\Local\Programs\cursor\resources\app\bin
+PS C:\Users\Prabanjani\coding-cafe\week01> $env:Path -split ';'
+C:\windows\system32
+C:\windows
+C:\windows\System32\Wbem
+C:\windows\System32\WindowsPowerShell\v1.0\
+C:\windows\System32\OpenSSH\
+C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common
+C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR
+C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps
+C:\Program Files\HP\OMEN-Broadcast\Common
+C:\Program Files\nodejs\
+C:\Program Files\Common Files\Autodesk Shared\
+C:\Program Files\dotnet\
+C:\Program Files\Git\cmd
+C:\Users\Prabanjani\AppData\Local\Programs\Python\Python313\Scripts\
+C:\Users\Prabanjani\AppData\Local\Programs\Python\Python313\
+C:\Users\Prabanjani\AppData\Local\Programs\Python\Launcher\
+C:\Users\Prabanjani\AppData\Local\Microsoft\WindowsApps
+C:\Users\Prabanjani\AppData\Local\Programs\Microsoft VS Code\bin
+C:\Program Files\JetBrains\PyCharm 2025.1.2\bin
+
+C:\Users\Prabanjani\AppData\Roaming\npm
+C:\Users\Prabanjani\AppData\Local\Programs\cursor\resources\app\bin
+PS C:\Users\Prabanjani\coding-cafe\week01> Get-Command python
+
+CommandType     Name                                               Version
+-----------     ----                                               -------
+Application     python.exe                                         3.13....
+
+
+PS C:\Users\Prabanjani\coding-cafe\week01> Get-Command pip
+
+CommandType     Name                                               Version
+-----------     ----                                               -------
+Application     pip.exe                                            0.0.0.0
+
+
+PS C:\Users\Prabanjani\coding-cafe\week01> powershell pyton
+pyton : The term 'pyton' is not recognized as the name of a cmdlet,
+function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ pyton
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (pyton:String) [], CommandNo
+   tFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe\week01> "8.term is not recognized" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe\week01> powershell
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Prabanjani\coding-cafe\week01> cd ~\coding-cafe
+PS C:\Users\Prabanjani\coding-cafe> python -m venv .venv
+PS C:\Users\Prabanjani\coding-cafe> o
+o : The term 'o' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was
+included, verify that the path is correct and try again.
+At line:1 char:1
++ o
++ ~
+    + CategoryInfo          : ObjectNotFound: (o:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe> python -m venv .venv
+PS C:\Users\Prabanjani\coding-cafe> ls
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:35                .venv
+d-----        30-08-2026     07:32                week01
+d-----        30-08-2026     07:04                week02
+-a----        30-08-2026     07:04              0 README.md
+
+
+PS C:\Users\Prabanjani\coding-cafe> ls -Force
+
+
+    Directory: C:\Users\Prabanjani\coding-cafe
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30-08-2026     07:35                .venv
+d-----        30-08-2026     07:32                week01
+d-----        30-08-2026     07:04                week02
+-a----        30-08-2026     07:04              0 README.md
+
+
+PS C:\Users\Prabanjani\coding-cafe> "10. it actually did for me for some reason :|" >> notes.md
+PS C:\Users\Prabanjani\coding-cafe> powershell
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Prabanjani\coding-cafe> venv\Scripts\Activate.ps1
+venv\Scripts\Activate.ps1 : The module 'venv' could not be loaded. For
+more information, run 'Import-Module venv'.
+At line:1 char:1
++ venv\Scripts\Activate.ps1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (venv\Scripts\Activate.ps1:S
+   tring) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoLoadModule
+
+PS C:\Users\Prabanjani\coding-cafe> Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+PS C:\Users\Prabanjani\coding-cafe> .venv\Scripts\Activate.ps1
+(.venv) PS C:\Users\Prabanjani\coding-cafe>
+
+
+
+
+
+
+
+
+
+
+                                            Get-Command python
+
+CommandType     Name                                               Version
+-----------     ----                                               -------
+Application     python.exe                                         3.13....
+
+
+(.venv) PS C:\Users\Prabanjani\coding-cafe> "12. Yes it is the same version from before" >> notes.md
+(.venv) PS C:\Users\Prabanjani\coding-cafe> cd week01
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week01> cd..
+(.venv) PS C:\Users\Prabanjani\coding-cafe> cd week02
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> "12. Yes it is the same version from before" >> notes.md
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> pip list
+Package Version
+------- -------
+pip     25.0.1
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> pip install requests
+Collecting requests
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting charset_normalizer<4,>=2 (from requests)
+  Downloading charset_normalizer-3.5.1-cp313-cp313-win_amd64.whl.metadata (46 kB)
+Collecting idna<4,>=2.5 (from requests)
+  Downloading idna-3.19-py3-none-any.whl.metadata (9.2 kB)
+Collecting urllib3<3,>=1.26 (from requests)
+  Downloading urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests)
+  Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+Downloading charset_normalizer-3.5.1-cp313-cp313-win_amd64.whl (199 kB)
+Downloading idna-3.19-py3-none-any.whl (68 kB)
+Downloading urllib3-2.7.0-py3-none-any.whl (131 kB)
+Installing collected packages: urllib3, idna, charset_normalizer, certifi, requests
+Successfully installed certifi-2026.7.22 charset_normalizer-3.5.1 idna-3.19 requests-2.34.2 urllib3-2.7.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> pip list
+Package            Version
+------------------ ---------
+certifi            2026.7.22
+charset-normalizer 3.5.1
+idna               3.19
+pip                25.0.1
+requests           2.34.2
+urllib3            2.7.0
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> "except for pip version 25.0.1 nothing else was there." >> notes.md
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> cd..
+(.venv) PS C:\Users\Prabanjani\coding-cafe> pip list
+Package            Version
+------------------ ---------
+certifi            2026.7.22
+charset-normalizer 3.5.1
+idna               3.19
+pip                25.0.1
+requests           2.34.2
+urllib3            2.7.0
+(.venv) PS C:\Users\Prabanjani\coding-cafe> cd week02
+(.venv) PS C:\Users\Prabanjani\coding-cafe\week02> deactivate
+PS C:\Users\Prabanjani\coding-cafe\week02> powershell deactivate
+deactivate : The term 'deactivate' is not recognized as the name of a
+cmdlet, function, script file, or operable program. Check the spelling of
+the name, or if a path was included, verify that the path is correct and
+try again.
+At line:1 char:1
++ deactivate
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (deactivate:String) [], Comm
+   andNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe\week02> Get-Command python
+
+CommandType     Name                                               Version
+-----------     ----                                               -------
+Application     python.exe                                         3.13....
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> "14. Still shows same version" >>notes.md
+PS C:\Users\Prabanjani\coding-cafe\week02> help
+
+TOPIC
+    Windows PowerShell Help System
+
+SHORT DESCRIPTION
+    Displays help about Windows PowerShell cmdlets and concepts.
+
+LONG DESCRIPTION
+    Windows PowerShell Help describes Windows PowerShell cmdlets,
+    functions, scripts, and modules, and explains concepts, including
+    the elements of the Windows PowerShell language.
+
+    Windows PowerShell does not include help files, but you can read the
+    help topics online, or use the Update-Help cmdlet to download help files    to your computer and then use the Get-Help cmdlet to display the help
+    topics at the command line.
+
+    You can also use the Update-Help cmdlet to download updated help files
+    as they are released so that your local help content is never obsolete.
+    Without help files, Get-Help displays auto-generated help for cmdlets,
+    functions, and scripts.
+
+
+  ONLINE HELP
+    You can find help for Windows PowerShell online in the TechNet Library
+    beginning at http://go.microsoft.com/fwlink/?LinkID=108518.
+
+    To open online help for any cmdlet or function, type:
+
+        Get-Help <cmdlet-name> -Online
+
+  UPDATE-HELP
+    To download and install help files on your computer:
+
+       1. Start Windows PowerShell with the "Run as administrator" option.
+       2. Type:
+
+          Update-Help
+
+    After the help files are installed, you can use the Get-Help cmdlet to
+    display the help topics. You can also use the Update-Help cmdlet to
+    download updated help files so that your local help files are always
+    up-to-date.
+
+    For more information about the Update-Help cmdlet, type:
+
+       Get-Help Update-Help -Online
+
+    or go to: http://go.microsoft.com/fwlink/?LinkID=210614
+
+
+  GET-HELP
+    The Get-Help cmdlet displays help at the command line from content in
+    help files on your computer. Without help files, Get-Help displays basic    help about cmdlets and functions. You can also use Get-Help to display
+    online help for cmdlets and functions.
+
+    To get help for a cmdlet, type:
+
+        Get-Help <cmdlet-name>
+
+    To get online help, type:
+
+        Get-Help <cmdlet-name> -Online
+
+    The titles of conceptual topics begin with "About_".
+    To get help for a concept or language element, type:
+
+        Get-Help About_<topic-name>
+
+    To search for a word or phrase in all help files, type:
+
+        Get-Help <search-term>
+
+    For more information about the Get-Help cmdlet, type:
+
+        Get-Help Get-Help -Online
+
+    or go to: http://go.microsoft.com/fwlink/?LinkID=113316
+
+
+  EXAMPLES:
+      Save-Help              : Download help files from the Internet and saves
+                               them on a file share.
+      Update-Help            : Downloads and installs help files from the
+                               Internet or a file share.
+      Get-Help Get-Process   : Displays help about the Get-Process cmdlet.
+      Get-Help Get-Process -Online
+                             : Opens online help for the Get-Process cmdlet.
+      Help Get-Process       : Displays help about Get-Process one page at a time.
+      Get-Process -?         : Displays help about the Get-Process cmdlet.
+      Get-Help About_Modules : Displays help about Windows PowerShell modules.
+      Get-Help remoting      : Searches the help topics for the word "remoting."
+
+  SEE ALSO:
+      about_Updatable_Help
+      Get-Help
+      Save-Help
+      Update-Help
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02> help Get-ChildItem
+
+NAME
+    Get-ChildItem
+
+SYNTAX
+    Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include
+    <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint32>]
+    [-Force] [-Name] [-UseTransaction] [-Attributes {ReadOnly | Hidden |
+    System | Directory | Archive | Device | Normal | Temporary |
+    SparseFile | ReparsePoint | Compressed | Offline | NotContentIndexed |
+    Encrypted | IntegrityStream | NoScrubData}] [-FollowSymlink]
+    [-Directory] [-File] [-Hidden] [-ReadOnly] [-System]
+    [<CommonParameters>]
+
+    Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include
+    <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint32>]
+    [-Force] [-Name] [-UseTransaction] [-Attributes {ReadOnly | Hidden |
+    System | Directory | Archive | Device | Normal | Temporary |
+    SparseFile | ReparsePoint | Compressed | Offline | NotContentIndexed |
+    Encrypted | IntegrityStream | NoScrubData}] [-FollowSymlink]
+    [-Directory] [-File] [-Hidden] [-ReadOnly] [-System]
+    [<CommonParameters>]
+
+
+ALIASES
+    gci
+    ls
+    dir
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer.
+    It is displaying only partial help.
+        -- To download and install Help files for the module that includes
+    this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help
+    Get-ChildItem -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkID=113308.
+
+
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> help Get-ChildItem
+
+NAME
+    Get-ChildItem
+
+SYNTAX
+    Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include
+    <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint32>]
+    [-Force] [-Name] [-UseTransaction] [-Attributes {ReadOnly | Hidden |
+    System | Directory | Archive | Device | Normal | Temporary |
+    SparseFile | ReparsePoint | Compressed | Offline | NotContentIndexed |
+    Encrypted | IntegrityStream | NoScrubData}] [-FollowSymlink]
+    [-Directory] [-File] [-Hidden] [-ReadOnly] [-System]
+    [<CommonParameters>]
+
+    Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include
+    <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint32>]
+
+    [-Force] [-Name] [-UseTransaction] [-Attributes {ReadOnly | Hidden |
+    System | Directory | Archive | Device | Normal | Temporary |
+    SparseFile | ReparsePoint | Compressed | Offline | NotContentIndexed |
+    Encrypted | IntegrityStream | NoScrubData}] [-FollowSymlink]
+    [-Directory] [-File] [-Hidden] [-ReadOnly] [-System]
+
+
+ALIASES
+    gci
+    ls
+    dir
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer.
+    It is displaying only partial help.
+        -- To download and install Help files for the module that includes
+    this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help
+    Get-ChildItem -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkID=113308.
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02>
+PS C:\Users\Prabanjani\coding-cafe\week02> help Get-Children -Online
+Get-Help : Get-Help could not find Get-Children in a help file in this
+session. To download updated help topics type: "Update-Help". To get help
+online, search for the help topic in the TechNet library at
+https:/go.microsoft.com/fwlink/?LinkID=107116.
+At line:55 char:5
++     Get-Help @PSBoundParameters | more
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [Get-Help], HelpNot
+   FoundException
+    + FullyQualifiedErrorId : HelpNotFound,Microsoft.PowerShell.Commands.G
+   etHelpCommand
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> help Get-ChildItem -Online
+
+PS C:\Users\Prabanjani\coding-cafe\week02> -Recurse
+-Recurse : The term '-Recurse' is not recognized as the name of a cmdlet,
+function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ -Recurse
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-Recurse:String) [], Comman
+   dNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Prabanjani\coding-cafe\week02> help help
+
+NAME
+    Get-Help
+
+SYNTAX
+    Get-Help [[-Name] <string>] [-Path <string>] [-Category {Alias |
+    Cmdlet | Provider | General | FAQ | Glossary | HelpFile |
+    ScriptCommand | Function | Filter | ExternalScript | All | DefaultHelp
+    | Workflow | DscResource | Class | Configuration}] [-Component
+    <string[]>] [-Functionality <string[]>] [-Role <string[]>] [-Full]
+    [<CommonParameters>]
+
+    Get-Help [[-Name] <string>] -Detailed [-Path <string>] [-Category
+    {Alias | Cmdlet | Provider | General | FAQ | Glossary | HelpFile |
+    ScriptCommand | Function | Filter | ExternalScript | All | DefaultHelp
+    | Workflow | DscResource | Class | Configuration}] [-Component
+    <string[]>] [-Functionality <string[]>] [-Role <string[]>]
+    [<CommonParameters>]
+
+    Get-Help [[-Name] <string>] -Examples [-Path <string>] [-Category
+    {Alias | Cmdlet | Provider | General | FAQ | Glossary | HelpFile |
+    ScriptCommand | Function | Filter | ExternalScript | All | DefaultHelp
+    | Workflow | DscResource | Class | Configuration}] [-Component
+    <string[]>] [-Functionality <string[]>] [-Role <string[]>]
+    [<CommonParameters>]
+
+    Get-Help [[-Name] <string>] -Parameter <string> [-Path <string>]
+    [-Category {Alias | Cmdlet | Provider | General | FAQ | Glossary |
+    HelpFile | ScriptCommand | Function | Filter | ExternalScript | All |
+    DefaultHelp | Workflow | DscResource | Class | Configuration}]
+    [-Component <string[]>] [-Functionality <string[]>] [-Role <string[]>]
+     [<CommonParameters>]
+
+    Get-Help [[-Name] <string>] -Online [-Path <string>] [-Category {Alias
+    | Cmdlet | Provider | General | FAQ | Glossary | HelpFile |
+    ScriptCommand | Function | Filter | ExternalScript | All | DefaultHelp
+    | Workflow | DscResource | Class | Configuration}] [-Component
+    <string[]>] [-Functionality <string[]>] [-Role <string[]>]
+    [<CommonParameters>]
+
+    Get-Help [[-Name] <string>] -ShowWindow [-Path <string>] [-Category
+    {Alias | Cmdlet | Provider | General | FAQ | Glossary | HelpFile |
+    ScriptCommand | Function | Filter | ExternalScript | All | DefaultHelp
+    | Workflow | DscResource | Class | Configuration}] [-Component
+    <string[]>] [-Functionality <string[]>] [-Role <string[]>]
+    [<CommonParameters>]
+
+
+ALIASES
+    None
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer.
+    It is displaying only partial help.
+        -- To download and install Help files for the module that includes
+    this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help
+    Get-Help -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkID=113316.
+
+
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> cd cod
+cd : Cannot find path 'C:\Users\Prabanjani\coding-cafe\week02\cod' because
+it does not exist.
+At line:1 char:1
++ cd cod
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Praban...cafe\week
+   02\cod:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.S
+   etLocationCommand
+
+PS C:\Users\Prabanjani\coding-cafe\week02> history
+
+  Id CommandLine
+  -- -----------
+   1 venv\Scripts\Activate.ps1
+   2 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+   3 .venv\Scripts\Activate.ps1
+   4 Get-Command python
+   5 "12. Yes it is the same version from before" >> notes.md
+   6 cd week01
+   7 cd..
+   8 cd week02
+   9 "12. Yes it is the same version from before" >> notes.md
+  10 pip list
+  11 pip install requests
+  12 pip list
+  13 "except for pip version 25.0.1 nothing else was there." >> notes.md
+  14 cd..
+  15 pip list
+  16 cd week02
+  17 deactivate
+  18 powershell deactivate
+  19 Get-Command python
+  20 "14. Still shows same version" >>notes.md
+  21 help
+  22 help Get-ChildItem
+  23 help Get-ChildItem
+  24 help Get-Children -Online
+  25 help Get-ChildItem -Online
+  26 -Recurse
+  27 help help
+  28 cd cod
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> ^C
+PS C:\Users\Prabanjani\coding-cafe\week02> ^C
+PS C:\Users\Prabanjani\coding-cafe\week02> ^C
+PS C:\Users\Prabanjani\coding-cafe\week02> ^C
+PS C:\Users\Prabanjani\coding-cafe\week02> python
+Python 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+KeyboardInterrupt
+>>> exit()
+PS C:\Users\Prabanjani\coding-cafe\week02> python
+Python 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+KeyboardInterrupt
+>>> ^Z
+PS C:\Users\Prabanjani\coding-cafe\week02> history | Select-Object
+
+  Id CommandLine
+  -- -----------
+   1 venv\Scripts\Activate.ps1
+   2 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+   3 .venv\Scripts\Activate.ps1
+   4 Get-Command python
+   5 "12. Yes it is the same version from before" >> notes.md
+   6 cd week01
+   7 cd..
+   8 cd week02
+   9 "12. Yes it is the same version from before" >> notes.md
+  10 pip list
+  11 pip install requests
+  12 pip list
+  13 "except for pip version 25.0.1 nothing else was there." >> notes.md
+  14 cd..
+  15 pip list
+  16 cd week02
+  17 deactivate
+  18 powershell deactivate
+  19 Get-Command python
+  20 "14. Still shows same version" >>notes.md
+  21 help
+  22 help Get-ChildItem
+  23 help Get-ChildItem
+  24 help Get-Children -Online
+  25 help Get-ChildItem -Online
+  26 -Recurse
+  27 help help
+  28 cd cod
+  29 history
+  30 python
+  31 python
+
+
+PS C:\Users\Prabanjani\coding-cafe\week02> history | Select-Object -ExpandProperty CommandLine > week02\lab01-log.txt
+out-file : Could not find a part of the path
+'C:\Users\Prabanjani\coding-cafe\week02\week02\lab01-log.txt'.
+At line:1 char:1
++ history | Select-Object -ExpandProperty CommandLine > week02\lab01-lo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OpenError: (:) [Out-File], DirectoryNotFound
+   Exception
+    + FullyQualifiedErrorId : FileOpenFailure,Microsoft.PowerShell.Command
+   s.OutFileCommand
+
+PS C:\Users\Prabanjani\coding-cafe\week02> history | Select-Object -ExpandProperty CommandLine > week02\lab01-log.txt
+out-file : Could not find a part of the path
+'C:\Users\Prabanjani\coding-cafe\week02\week02\lab01-log.txt'.
+At line:1 char:1
++ history | Select-Object -ExpandProperty CommandLine > week02\lab01-lo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OpenError: (:) [Out-File], DirectoryNotFound
+   Exception
+    + FullyQualifiedErrorId : FileOpenFailure,Microsoft.PowerShell.Command
+   s.OutFileCommand
+
+PS C:\Users\Prabanjani\coding-cafe\week02> history | Select-Object -ExpandProperty CommandLine > week02\lab01-log.txt
+out-file : Could not find a part of the path
+'C:\Users\Prabanjani\coding-cafe\week02\week02\lab01-log.txt'.
+At line:1 char:1
++ history | Select-Object -ExpandProperty CommandLine > week02\lab01-lo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OpenError: (:) [Out-File], DirectoryNotFound
+   Exception
+    + FullyQualifiedErrorId : FileOpenFailure,Microsoft.PowerShell.Command
+   s.OutFileCommand
+
+PS C:\Users\Prabanjani\coding-cafe\week02>
